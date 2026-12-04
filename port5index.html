@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarun | Portfolio</title>
+    <link rel="stylesheet" href="1index.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a class="logo" href="#home">Tarun</a>
+
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home Section -->
+        <section class="hero" id="home">
+            <p class="welcome">HELLO, I'M</p>
+            <h1>Tarun</h1>
+            <h2>Aspiring Frontend Developer</h2>
+
+            <p>
+                I'm a student learning to build simple,
+                useful websites with HTML, CSS, and JavaScript.
+            </p>
+
+            <a class="button" href="#projects">See my projects</a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p>
+                I'm a student learning web development.
+                I enjoy creating websites and hope to work
+                as a frontend developer.
+            </p>
+
+            <p>
+                <strong>Education:</strong>
+                Add your school or course here.
+            </p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <ul class="skills">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Git</li>
+                <li>GitHub</li>
+            </ul>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <div class="projects">
+
+                <article>
+                    <h3>Portfolio Website</h3>
+                    <p>
+                        A website to introduce myself.
+                        Made with HTML and CSS.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>My Second Project</h3>
+                    <p>
+                        Add your project description here.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <p>
+                Email me at
+                <a href="mailto:tarunsangreshi@gmail.com">
+                    tarunsangreshi@gmail.com
+                </a>
+            </p>
+
+            <form id="contact-form">
+
+                <label for="name">Name</label>
+                <input id="name" name="name"
+                       type="text" required>
+
+                <label for="email">Email</label>
+                <input id="email" name="email"
+                       type="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message"
+                          rows="4" required></textarea>
+
+                <button class="button" type="submit">
+                    Send message
+                </button>
+
+                <p id="form-message" aria-live="polite"></p>
+
+            </form>
+
+            <p class="note">
+                This is a demo. The form does not send
+                information to a server.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>©️ 2026 Tarun</p>
+
+        <p>
+            <a href="https://github.com/">GitHub</a> .
+            <a href="https://www.linkedin.com/">LinkedIn</a>
+        </p>
+    </footer>
+
+</body>
+</html>
